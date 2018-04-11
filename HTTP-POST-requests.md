@@ -1,4 +1,4 @@
-HTTP Proxy blocks are accessible via HTTP and allow HTTP POST requests to update their value. _(HTTP Proxies confirm to the [Linked Data Notifications](https://www.w3.org/TR/ldn/) specification)_
+HTTP Proxy blocks are accessible via HTTP and allow HTTP POST requests to update their value. _(HTTP Proxies conform to the [Linked Data Notifications](https://www.w3.org/TR/ldn/) specification)_
 
 A certain value type must be selected in the HTTP Proxy, and only requests of that type will be accepted.
 
